@@ -1,0 +1,4 @@
+/* In your App.css or component CSS */
+.home-container, .navbar {
+  background: transparent !important;
+}

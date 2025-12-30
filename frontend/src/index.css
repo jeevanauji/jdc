@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+    margin: 0;
+    background: oklch(21% 0.034 264.665);
+    overflow-x: hidden;
+}
