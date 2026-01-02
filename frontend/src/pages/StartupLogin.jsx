@@ -1,9 +1,18 @@
 import React from "react";
-
+import { useNavigate } from "react-router-dom";
 const StartupLogin = () => {
+const navigate = useNavigate();
+
+  const submitForm = (e) => {
+    e.preventDefault(); // stop page reload
+    navigate('/startupdashboard');
+  };
+
   return (
     <div className="h-full flex items-center justify-center pt-50">
-      <form className="max-w-sm w-full p-5 bg-gray-700 rounded-lg shadow-lg">
+      <form
+      onSubmit={submitForm}
+       className="max-w-sm w-full p-5 bg-gray-700 rounded-lg shadow-lg">
         <div className="mb-5">
           <label
             htmlFor="email"
@@ -55,6 +64,7 @@ const StartupLogin = () => {
         <button
           type="submit"
           className="w-full text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 font-medium rounded-md text-sm px-4 py-2.5"
+          
         >
           Submit
         </button>

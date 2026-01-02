@@ -2,7 +2,8 @@
 
 body {
     margin: 0;
-    /* background: oklch(21% 0.034 264.665); */
-    background: #fff;
+    background: oklch(21% 0.034 264.665);
+    /* background: #fff; */
     overflow-x: hidden;
+    color: #fff;
 }
